@@ -58,8 +58,8 @@ header .meta{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:
 .mf{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:url(img/fmask.svg) 0 0/100% 100%;mask:url(img/fmask.svg) 0 0/100% 100%}
 .logo b{font-weight:700}.logo span{font-weight:300;color:var(--mut);margin-left:.04em}
 .logo .tile{width:44px}
-.tile .fp{position:absolute;inset:0;width:100%;height:100%;max-width:none;transition:opacity .45s ease}
-@media(hover:hover) and (prefers-reduced-motion:no-preference){.logo:hover .fp{opacity:0}}
+.tile .fp{position:absolute;inset:0;width:100%;height:100%;max-width:none;transition:opacity .9s ease}
+html.fx-anim .tile .fp{opacity:0}
 .logo .wd{height:23px;width:auto;display:block}
 
 /* hero */
@@ -749,6 +749,8 @@ const draw=ms=>{
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 draw(0);
 const loop=ms=>{draw(ms);if(!still&&(G1||G2))requestAnimationFrame(loop)};if(!still)requestAnimationFrame(loop);
+/* o F parado aparece primeiro e some com fade quando o metal líquido começa */
+if(!still&&G1)setTimeout(()=>document.documentElement.classList.add('fx-anim'),500);
 }
 
 {const T=[["Ana Paula Martins", "Martins Estética · Presidente Prudente", "Site", "Eu queria um site que tivesse a cara do meu negócio, e ficou até melhor do que imaginava. Tudo muito bem organizado e fácil de entender."], ["Ricardo Oliveira", "Oliveira Auto Center · Assis", "Automação", "Antes perdíamos muito tempo respondendo as mesmas perguntas no WhatsApp. Agora os clientes encontram as informações direto pelo site. Facilitou bastante nossa rotina."], ["Beatriz Ferreira", "BF Moda Feminina · Marília", "Loja virtual", "Fiquei muito feliz com o resultado da loja. Ficou bonita, funciona super bem pelo celular e agora consigo receber pedidos mesmo quando estou ocupada."], ["Marcelo Costa", "Costa Construções · Ourinhos", "Site", "Gostei muito de como tudo foi conduzido. Sempre me explicaram o que estava sendo feito e o resultado ficou muito profissional. Recomendo sem dúvidas."], ["Larissa Almeida", "Almeida Odontologia · Bauru", "Automação", "A confirmação automática das consultas ajudou demais aqui. A gente não precisa ficar mandando mensagem uma por uma e sobra mais tempo para atender os pacientes."], ["Felipe Rodrigues", "FR Suplementos · Tupã", "Loja virtual", "Eu tinha receio de montar uma loja virtual e acabar sendo complicado de mexer. Mas ficou tudo bem simples, consigo acompanhar os pedidos e atualizar os produtos tranquilamente."], ["Juliana Mendes", "JM Contabilidade · Araçatuba", "Sistema", "Nosso atendimento ficou muito mais organizado depois do sistema. Antes era muita informação espalhada, agora conseguimos encontrar tudo em poucos cliques."], ["Eduardo Lima", "Lima Transportes · Presidente Prudente", "Sistema", "Uma das melhores coisas foi ter tudo centralizado. Agora consigo acompanhar as solicitações sem precisar procurar informações em várias conversas e planilhas."], ["Camila Fernandes", "Café da Cami · Londrina", "Site", "Desde o primeiro contato fui muito bem atendida. O site ficou lindo, do jeitinho que eu queria, e meus clientes elogiam bastante quando acessam."], ["André Ribeiro", "Ribeiro Materiais · Marília", "Automação", "A automação facilitou muito nosso dia a dia. Algumas tarefas que antes precisavam de atenção o tempo todo agora acontecem sozinhas. Foi uma ótima escolha."], ["Natália Souza", "Ateliê Natália · Adamantina", "Loja virtual", "Eu precisava de uma forma mais prática de mostrar meus produtos e receber encomendas. Agora está tudo no mesmo lugar e ficou muito mais fácil para os clientes comprarem."], ["Pedro Henrique Alves", "PH Consultoria · Assis", "Site", "Gostei porque não foi só entregar o projeto e pronto. Tive orientação durante o processo, tiraram minhas dúvidas e me ajudaram a chegar no resultado que precisava."]];
