@@ -6,7 +6,7 @@
 <title>Site FluxoCorp</title>
 <link rel="icon" href="img/logo-tile.webp">
 <meta name="claude:search" content="Prévia do site da FluxoCorp, empresa de soluções digitais que cria sites, lojas virtuais, sistemas e automações. Hero preta centralizada com a logo, a frase Seu negócio no fluxo certo, um player de vídeo e botões com borda de cromo animado. Em fundo branco vêm um mosaico de números e projetos de exemplo em cartões empilhados, depois uma seção preta de depoimentos. Detalhes no degradê amarelo, rosa e azul da marca aparecem nos pontos finais dos títulos, nas etiquetas e no player. O rodapé enxuto traz o nome em cromo animado, Instagram, WhatsApp, e-mail e links para Privacidade, Termos e Cookies que abrem em janela, além de um aviso de cookies. Animações de entrada ao rolar e hero mais curta com o branco aparecendo embaixo. Depoimentos em letreiro 3D com colunas verticais rolando. Depoimentos reais de 12 clientes da região, com avatares ilustrados no lugar das fotos e fundos pretos com textura granulada e brilhos suaves e fundos brancos com chiado leve de TV.>
-<link rel=. Revisão de espaçamentos e responsividade, rodapé centralizado no celular. Destaques dos subtítulos com degradê animado da marca.preconnect href=. Mini chat no canto inferior direito com respostas rápidas sobre serviços, preço, prazo e manutenção, e perguntas digitadas enviadas direto para o WhatsApp. Brilhos dos fundos pretos em movimento lento.https://fonts.googleapis.com">
+<link rel=. Revisão de espaçamentos e responsividade, rodapé centralizado no celular. Destaques dos subtítulos com degradê animado da marca.preconnect href=. Mini chat no canto inferior direito com respostas rápidas sobre serviços, preço, prazo e manutenção, e perguntas digitadas enviadas direto para o WhatsApp. Brilhos dos fundos pretos em movimento lento.https://fonts.googleapis.com. Rolagem suave com inércia no computador.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
@@ -204,9 +204,12 @@ header .meta{font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:
 .hero::after,.procs::after,.lt::after,footer::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");background-size:180px;opacity:.09;mix-blend-mode:overlay}
 .lt::after{opacity:.13;mix-blend-mode:multiply;background-size:140px;animation:tvn .9s steps(1) infinite}
 @keyframes tvn{0%{background-position:0 0}20%{background-position:-37px 61px}40%{background-position:53px -29px}60%{background-position:-71px -47px}80%{background-position:23px 83px}}
+.mc-t b{letter-spacing:-.02em;font-size:15.5px}.mc-n1{font-weight:700;color:#d9dade}.mc-n2{font-weight:300;color:#7c7e86}
+.hero{clip-path:inset(0 round 0 0 clamp(32px,5vw,72px) clamp(32px,5vw,72px));-webkit-mask-image:-webkit-radial-gradient(#fff,#000);isolation:isolate}
+.procs{overflow:hidden;clip-path:inset(0 round clamp(32px,5vw,72px) clamp(32px,5vw,72px) 0 0);isolation:isolate}
 .hero::before,.procs::before{inset:-22%;animation:bgdrift 20s ease-in-out infinite alternate;will-change:transform}
 .procs::before{animation-duration:24s;animation-direction:alternate-reverse}
-.procs{overflow:clip}
+
 @keyframes bgdrift{0%{transform:translate3d(-6%,-3%,0) rotate(-3deg) scale(1)}33%{transform:translate3d(5%,4%,0) rotate(4deg) scale(1.07)}66%{transform:translate3d(-3%,5%,0) rotate(-2deg) scale(1.04)}100%{transform:translate3d(6%,-4%,0) rotate(3deg) scale(1.06)}}
 @media(prefers-reduced-motion:reduce){.hero::before,.procs::before{animation:none}}
 .mc{position:fixed;right:20px;bottom:20px;z-index:160;font-size:14px;transition:bottom .35s cubic-bezier(.16,1,.3,1),opacity .35s,translate .35s cubic-bezier(.16,1,.3,1)}
@@ -488,7 +491,7 @@ footer{position:relative;overflow:hidden;padding-top:clamp(0px,1vw,16px)}
 <div class="lg" id="lg" hidden><div class="lg-bg" data-close></div><article class="lg-c" role="dialog" aria-modal="true" aria-labelledby="lg-t"><button class="lg-x" type="button" data-close aria-label="Fechar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg></button><h2 id="lg-t"></h2><div class="lg-b" id="lg-b"></div></article></div>
 <div class="mc" id="mc">
   <section class="mc-p" id="mc-p" role="dialog" aria-label="Chat da FluxoCorp" hidden>
-    <header class="mc-h"><span class="tile mc-tile"><canvas class="mf"></canvas></span><span class="mc-t"><b>FluxoCorp</b><small><i></i>Dúvidas rápidas</small></span><button type="button" class="mc-x" id="mc-x" aria-label="Fechar chat"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></header>
+    <header class="mc-h"><span class="tile mc-tile"><canvas class="mf"></canvas></span><span class="mc-t"><b><span class="mc-n1">Fluxo</span><span class="mc-n2">Corp</span></b><small><i></i>Dúvidas rápidas</small></span><button type="button" class="mc-x" id="mc-x" aria-label="Fechar chat"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 4l8 8M12 4l-8 8"/></svg></button></header>
     <div class="mc-b" id="mc-b" aria-live="polite"></div>
     <form class="mc-f" id="mc-f" autocomplete="off"><input id="mc-i" type="text" placeholder="Escreva e envie pelo WhatsApp…" aria-label="Sua dúvida" maxlength="200"><button type="submit" aria-label="Enviar"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button></form>
   </section>
@@ -677,6 +680,14 @@ const loop=ms=>{draw(ms);if(!still&&(G1||G2))requestAnimationFrame(loop)};if(!st
  const lift=()=>{R.style.bottom=(CK&&!CK.hidden&&matchMedia('(max-width:700px)').matches)?(CK.offsetHeight+28)+'px':''};
  R.classList.add('away');const HE=document.getElementById('hero');if(HE)new IntersectionObserver(es=>R.classList.toggle('away',es[0].isIntersecting),{threshold:.35}).observe(HE);
  if(CK){new MutationObserver(lift).observe(CK,{attributes:true,attributeFilter:['hidden']});addEventListener('resize',lift);lift()}}}
+{const fine=matchMedia('(pointer:fine)').matches,RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(fine&&!RM){const H=document.documentElement;H.style.scrollBehavior='auto';let tgt=scrollY,cur=scrollY,run=false;
+  const max=()=>H.scrollHeight-innerHeight;
+  const step=()=>{cur+=(tgt-cur)*.1;if(Math.abs(tgt-cur)<.5){cur=tgt;run=false}scrollTo(0,cur);if(run)requestAnimationFrame(step)};
+  addEventListener('wheel',e=>{if(e.ctrlKey||e.defaultPrevented)return;const t=e.target;if(t.closest&&t.closest('.mc-b,.lg,[data-noscroll]'))return;e.preventDefault();if(!run){tgt=cur=scrollY}
+   let d=e.deltaY*(e.deltaMode===1?40:e.deltaMode===2?innerHeight:1);tgt=Math.max(0,Math.min(max(),tgt+d));if(!run){run=true;requestAnimationFrame(step)}},{passive:false});
+  addEventListener('scroll',()=>{if(!run){tgt=cur=scrollY}},{passive:true});
+  document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a||a.dataset.doc)return;const id=a.getAttribute('href').slice(1);const el=id&&document.getElementById(id);if(!el)return;e.preventDefault();tgt=Math.max(0,Math.min(max(),el.getBoundingClientRect().top+scrollY));cur=scrollY;if(!run){run=true;requestAnimationFrame(step)}})}}
 {const R=matchMedia('(prefers-reduced-motion: reduce)').matches;
  const mark=(sel,cls='rv',step=.09)=>document.querySelectorAll(sel).forEach((g)=>{[...(g.dataset&&g.matches('[data-g]')?g.children:[g])].forEach((e,i)=>{e.classList.add(cls);e.style.setProperty('--d',(i*step)+'s')})});
  const groups=['.hero .tx','.hd','.ph','.bento','.stack'];
@@ -685,7 +696,7 @@ const loop=ms=>{draw(ms);if(!still&&(G1||G2))requestAnimationFrame(loop)};if(!st
  document.querySelectorAll('.hd,.ph').forEach(g=>[...g.children].forEach((e,i)=>{e.classList.add('rv');e.style.setProperty('--d',(i*.1)+'s')}));
  document.querySelectorAll('.bento>.bx,.tqs>.tq').forEach((e,i,a)=>{e.classList.add('rv');e.style.setProperty('--d',([...e.parentNode.children].indexOf(e)*.1)+'s')});
  document.querySelectorAll('.vsl').forEach(e=>{e.classList.remove('rv');e.classList.add('rv-s');e.style.setProperty('--d','.3s')});
- document.querySelectorAll('.t3,.fcta,.giant,.fbar').forEach(e=>e.classList.add('rv'));
+ document.querySelectorAll('.t3,.fcta,.giant').forEach(e=>e.classList.add('rv'));
  const pcObs=()=>document.querySelectorAll('.stack>.pc').forEach(e=>e.classList.add('rv'));pcObs();
  const els=[...document.querySelectorAll('.rv,.rv-s')];
  if(R||!('IntersectionObserver' in window)){els.forEach(e=>e.classList.add('in'));}
